@@ -5,17 +5,17 @@
 #  All rights reserved. See MIT LICENSE for redistribution.
 #################################################################
 
-PKGNAME = epump
-PKGLIB = lib$(PKGNAME)
-PKG_SO_LIB = $(PKGLIB).so
-PKG_A_LIB = $(PKGLIB).a
+# PKGNAME = epump
+# PKGLIB = lib$(PKGNAME)
+# PKG_SO_LIB = $(PKGLIB).so
+# PKG_A_LIB = $(PKGLIB).a
 
-PREFIX = /usr/local
-INSTALL_INC_PATH = $(DESTDIR)$(PREFIX)/include
-INSTALL_LIB_PATH = $(DESTDIR)$(PREFIX)/lib
+# PREFIX = /usr/local
+# INSTALL_INC_PATH = $(DESTDIR)$(PREFIX)/include
+# INSTALL_LIB_PATH = $(DESTDIR)$(PREFIX)/lib
 
 ROOT := .
-PKGPATH := $(shell basename `/bin/pwd`)
+# PKGPATH := $(shell basename `/bin/pwd`)
 
 adif_inc = $(PREFIX)/include/adif
 adif_lib = $(PREFIX)/lib
